@@ -30,7 +30,9 @@ Replace script_name.py with the actual name of your Python script.
 https://www.instagram.com/reel/abc123/, https://www.instagram.com/user/profile/
 
 The script will output:
+
 For Reels: Profile name and the number of likes.
+
 For Profiles: Profile name and the number of followers.
 
 # Example output:
