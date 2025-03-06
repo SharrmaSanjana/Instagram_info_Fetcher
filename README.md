@@ -17,10 +17,13 @@ pip install instaloader
 
 # How to Use
 1.Clone or download this repository.
+
 2.Open a terminal/command prompt and navigate to the directory where the script is saved.
+
 3.Run the script:
 python script_name.py
 Replace script_name.py with the actual name of your Python script.
+
 4.When prompted, input Instagram URLs (either for a profile or reel) separated by commas.
 
 # Example input:
