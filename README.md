@@ -4,7 +4,9 @@ This Python script uses the instaloader library to fetch details about Instagram
 
 # Features
 Reel Information: Fetches the profile name and likes count for an Instagram reel.
+
 Profile Information: Fetches the profile name and the number of followers for an Instagram user profile.
+
 Multiple URL Support: The script allows you to input multiple URLs separated by commas and processes each one.
 
 # Requirements
@@ -12,7 +14,9 @@ Python 3.x
 instaloader library
 
 # Install Required Libraries
-Before running the script, you need to install the required libraries. You can do this using pip:
+Before running the script, you need to install the required libraries.
+
+You can do this using pip:
 pip install instaloader
 
 # How to Use
@@ -48,7 +52,9 @@ Followers Count: 1500
 # Error Handling
 
 Invalid URL Format: If the URL format is incorrect, the script will display an error message.
+
 Private Account or Incorrect URL: If the post or profile is private, or if the URL is incorrect, the script will notify you.
+
 Profile Does Not Exist: If the profile URL doesn't point to an existing profile, the script will display an error message.
 
 # License
