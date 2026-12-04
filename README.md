@@ -1,62 +1,42 @@
-# Instagram Reel and Profile Information Fetcher
+# Instagram Info Fetcher
 
-This Python script uses the instaloader library to fetch details about Instagram reels and user profiles. It retrieves information such as the username, likes count for reels, and the number of followers for user profiles. This script works with URLs provided by the user and can handle different URL formats.
+A command-line script that reads public details of Instagram reels and profiles with [Instaloader](https://instaloader.github.io/).
 
-# Features
-Reel Information: Fetches the profile name and likes count for an Instagram reel.
+| You give it | It prints |
+|---|---|
+| A reel address | The profile name and the number of likes |
+| A profile address | The profile name and the number of followers |
 
-Profile Information: Fetches the profile name and the number of followers for an Instagram user profile.
+Several addresses can be given at once, separated by commas.
 
-Multiple URL Support: The script allows you to input multiple URLs separated by commas and processes each one.
+## Run it
 
-# Requirements
-Python 3.x
-instaloader library
-
-# Install Required Libraries
-Before running the script, you need to install the required libraries.
-
-You can do this using pip:
+```
 pip install instaloader
+python reel_and_user_info_fetcher.py
+```
 
-# How to Use
-1.Clone or download this repository.
+When asked, paste one or more addresses:
 
-2.Open a terminal/command prompt and navigate to the directory where the script is saved.
+```
+https://www.instagram.com/reel/abc123/, https://www.instagram.com/someuser/
+```
 
-3.Run the script:
-python script_name.py
-Replace script_name.py with the actual name of your Python script.
+Example output:
 
-4.When prompted, input Instagram URLs (either for a profile or reel) separated by commas.
-
-# Example input:
-https://www.instagram.com/reel/abc123/, https://www.instagram.com/user/profile/
-
-The script will output:
-
-For Reels: Profile name and the number of likes.
-
-For Profiles: Profile name and the number of followers.
-
-# Example output:
-
+```
 Reel URL: https://www.instagram.com/reel/abc123/
 Profile Name: username123
 Likes Count: 2500
 ----------------------------------------
-Profile URL: https://www.instagram.com/user/profile/
-Profile Name: userprofile
+Profile URL: https://www.instagram.com/someuser/
+Profile Name: someuser
 Followers Count: 1500
 ----------------------------------------
-# Error Handling
+```
 
-Invalid URL Format: If the URL format is incorrect, the script will display an error message.
+## Notes
 
-Private Account or Incorrect URL: If the post or profile is private, or if the URL is incorrect, the script will notify you.
-
-Profile Does Not Exist: If the profile URL doesn't point to an existing profile, the script will display an error message.
-
-# License
-
-This project is licensed under the MIT License - see the LICENSE file for details
+- Invalid addresses and private accounts give an error message for that address and the script moves on to the next one.
+- Instagram can limit repeated requests. Use it for a few addresses at a time.
+- For reels only, see the smaller [insta-reel-info-fetcher](https://github.com/sharmasanjana17/insta-reel-info-fetcher).
