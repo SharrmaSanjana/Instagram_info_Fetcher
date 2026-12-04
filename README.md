@@ -39,4 +39,4 @@ Followers Count: 1500
 
 - Invalid addresses and private accounts give an error message for that address and the script moves on to the next one.
 - Instagram can limit repeated requests. Use it for a few addresses at a time.
-- For reels only, see the smaller [insta-reel-info-fetcher](https://github.com/sharmasanjana17/insta-reel-info-fetcher).
+- For reels only, see the smaller [insta-reel-info-fetcher](https://github.com/SharrmaSanjana/insta-reel-info-fetcher).
